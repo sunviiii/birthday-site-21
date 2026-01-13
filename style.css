@@ -1,0 +1,120 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* BODY */
+body {
+  background: black;
+  color: white;
+  overflow: hidden;
+}
+
+/* PAGE SYSTEM */
+.page {
+  position: absolute;
+  inset: 0;
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+/* VIDEO BACKGROUND */
+.bg-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* LOCK SCREEN CENTER BOX */
+.center-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.45);
+  padding: 30px;
+  border-radius: 14px;
+  text-align: center;
+  width: 320px;
+}
+
+.center-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: none;
+}
+
+.center-box button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.message {
+  margin-top: 10px;
+  min-height: 20px;
+}
+
+/* BIRTHDAY PAGE SCROLL FIX */
+#birthdayPage {
+  position: relative;
+  overflow-y: auto;
+}
+
+/* BIRTHDAY CONTENT */
+.birthday-container {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.birthday-container h1 {
+  margin-bottom: 30px;
+}
+
+/* LETTER */
+.letter {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 30px;
+  border-radius: 18px;
+  text-align: left;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.letter p {
+  margin-bottom: 18px;
+}
+
+/* SIGNATURE */
+.signature {
+  position: fixed;
+  bottom: 10px;
+  right: 20px;
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+.birthday-container {
+  overflow-y: auto;
+  max-height: 100vh;
+}
+
+.letter {
+  margin-bottom: 80px;
+}
